@@ -1,0 +1,10 @@
+pandas>=2.2
+numpy>=1.26
+scipy
+scikit-learn>=1.5
+hmmlearn>=0.3.2
+yfinance>=0.2.50
+plotly
+streamlit>=1.50
+joblib
+pyyaml

@@ -1,0 +1,7 @@
+random_state: 42
+tickers: ["^NSEI", "^GSPC"]
+start: "2008-01-01"
+states: [2, 3, 4]
+# annualised mean return beyond +/- this is Bullish/Bearish, otherwise Sideways
+trend_threshold: 0.05
+walk_forward: {min_train: 1260, test: 252}
