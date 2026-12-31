@@ -3,8 +3,8 @@ Unsupervised regime analysis. **Research and educational tool, not investment ad
 
 ## Run
     pip install -r requirements.txt pytest
-    python main.py          # downloads data, walk-forward, saves models
-    python -m pytest
+    python3 main.py          # downloads data, walk-forward, saves models
+    python3 -m pytest
     streamlit run home.py
 
 ## Method
